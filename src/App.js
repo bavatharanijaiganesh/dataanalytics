@@ -1,17 +1,16 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import JavaFullStack from './components/JavaFullStack';
-import PythonFullStack from './components/PythonFullStack';
-import MernStack from './components/MernStack';
+import DataAnalytics from './components/DataAnalytics';
+import ThankYou from './components/ThankYou';
 
 function App() {
   return (
     <Router>
       <Routes>
-        <Route path="/java-fullstack-course-in-coimbatore" element={<JavaFullStack />} />
-        <Route path="/python-fullstack-course-in-coimbatore" element={<PythonFullStack />} />
-        <Route path="/mern-stack-course-in-coimbatore" element={<MernStack />} />
-        <Route path="*" element={<Navigate to="/java-fullstack-course-in-coimbatore" />} />
+        <Route path="/dataanalytics-course-in-coimbatore" element={<DataAnalytics />} />
+        <Route path="/dataanalytics-course-in-coimbatore/thankyou" element={<ThankYou />} />
+        <Route path="/dataanalytics-course-in-coimbatore/thankyou/" element={<ThankYou />} />
+        <Route path="*" element={<Navigate to="/dataanalytics-course-in-coimbatore" />} />
       </Routes>
     </Router>
   );
