@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/dataanalytics-course-in-coimbatore/static/css/main.8407e2b3.css",
+    "main.js": "/dataanalytics-course-in-coimbatore/static/js/main.5ad1be67.js",
+    "static/js/453.0a0b2dba.chunk.js": "/dataanalytics-course-in-coimbatore/static/js/453.0a0b2dba.chunk.js",
+    "index.html": "/dataanalytics-course-in-coimbatore/index.html",
+    "main.8407e2b3.css.map": "/dataanalytics-course-in-coimbatore/static/css/main.8407e2b3.css.map",
+    "main.5ad1be67.js.map": "/dataanalytics-course-in-coimbatore/static/js/main.5ad1be67.js.map",
+    "453.0a0b2dba.chunk.js.map": "/dataanalytics-course-in-coimbatore/static/js/453.0a0b2dba.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8407e2b3.css",
+    "static/js/main.5ad1be67.js"
+  ]
+}
